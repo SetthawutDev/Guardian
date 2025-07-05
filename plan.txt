@@ -1,0 +1,43 @@
+037HD (Folder)
+- sub_url.json
+- scan_log.json
+- Raw Data (folder) -> Full URL/No Duplicate
+    - Raw 2025-07-04 (folder)
+        - clean.json
+        - flagged.json (ตัวร้าย)
+        - error.json
+    - Raw 2025-07-05 (folder)
+        - clean.json
+        - flagged.json (ตัวร้าย)
+        - error.json
+- Scan Summaries (folder) -> log file
+    - summary_2025-07-04.log -> Sub-URL can history. 
+    - summary_2025-07-05.log
+- All Time Raccord (folder) -> Full URL/No Duplicate
+    - clean.json
+    - flagged.json (ตัวร้าย)
+    - error.json
+- flagged_domain_for_extension.json (Used for Extension) -> Only Domain/No Duplicate
+
+-------------------------------------------------------------------------------------------------------
+
+Main Database
+-> full_url_for_scanner (data) -> [From (All Time Raccord (folder)) every targets url.]
+    -> All full url from every targets URL. Skip url already scanned. 
+        - clean.json
+        - flagged.json (ตัวร้าย)
+        - error.json
+-> flagged_domain_for_extension.json (Used for Extension) -> From [full_url_for_scanner (data)]
+
+-------------------------------------------------------------------------------------------------------
+
+URL Targets
+-> Targets URL (folder)  [Use for scanner.] -> Main URL/No Duplicate
+    - Target_Url_2025-07-04.json 
+    - Target_Url_2025-07-05.json
+    - Target_Url_2025-07-06.json
+-> already scan_log.log
+    [Example in file]
+        Target_Url_2025-07-04   [already scanned][2025-07-04]
+        Target_Url_2025-07-05   [already scanned][2025-07-05]   
+        Target_Url_2025-07-06   [already scanned][2025-07-06]
